@@ -6,9 +6,9 @@
 
 | Project | What it shows | Stack | Status |
 |---|---|---|---|
-| **[mcp-edge-gateway](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway)** | Stateless MCP server with schema validation, origin and token checks | JavaScript, MCP SDK v2, Cloudflare Workers | [![CI](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway/actions) |
-| **[multi-ai-orchestrator-core](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core)** | Exclusive leases, provider fallback, hash-chained audit, SQL reporting | Python, SQLite, Docker | [![CI](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core/actions/workflows/ci.yml/badge.svg)](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core/actions) |
-| **[ai-native-deploy-guard](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard)** | Release gate for secrets, personal data and web hardening | Python, GitHub Actions | [![CI](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions) |
+| **[mcp-edge-gateway](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway)** | Stateless MCP server with schema validation, origin and token checks | JavaScript, MCP SDK v2, Cloudflare Workers | [![CI](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway/actions) |
+| **[multi-ai-orchestrator-core](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core)** | Exclusive leases, provider fallback, hash-chained audit, SQL reporting | Python, SQLite, Docker | [![CI](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core/actions) |
+| **[ai-native-deploy-guard](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard)** | Release gate for secrets, personal data and web hardening | Python, GitHub Actions | [![CI](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions) |
 
 ## Reviewing in five minutes
 
