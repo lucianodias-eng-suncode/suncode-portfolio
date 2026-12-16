@@ -1,32 +1,23 @@
-# AI Engineering Portfolio
+# Engineering Portfolio (index)
 
-**Luciano Dias | SUN CODE .dev Solutions**: agents, MCP, orchestration and delivery guardrails.
+**Luciano Dias | SUN CODE .dev Solutions**
 
-[![CI](https://github.com/lucianodias-eng-suncode/suncode-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/lucianodias-eng-suncode/suncode-portfolio/actions/workflows/ci.yml)
+> **This repository is only an index.** There is no code here. Each project lives in its own repository, with its own tests and CI.
 
-Three small projects, each runnable in minutes, each with tests and an honest list of limits.
+| Project | What it shows | Stack | Status |
+|---|---|---|---|
+| **[mcp-edge-gateway](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway)** | Stateless MCP server with schema validation, origin and token checks | JavaScript, MCP SDK v2, Cloudflare Workers | [![CI](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/lucianodias-eng-suncode/mcp-edge-gateway/actions) |
+| **[multi-ai-orchestrator-core](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core)** | Exclusive leases, provider fallback, hash-chained audit, SQL reporting | Python, SQLite, Docker | [![CI](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core/actions/workflows/ci.yml/badge.svg)](https://github.com/lucianodias-eng-suncode/multi-ai-orchestrator-core/actions) |
+| **[ai-native-deploy-guard](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard)** | Release gate for secrets, personal data and web hardening | Python, GitHub Actions | [![CI](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions) |
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [mcp-edge-gateway](mcp-edge-gateway/) | Stateless MCP server, schema validation, origin and token checks | JavaScript, MCP SDK v2, Cloudflare Workers |
-| [multi-ai-orchestrator-core](multi-ai-orchestrator-core/) | Leases, provider fallback, hash-chained audit, SQL reporting | Python, SQLite, Docker |
-| [ai-native-deploy-guard](ai-native-deploy-guard/) | Pre-deployment gate for secrets, personal data and web hardening | Python, GitHub Actions |
+## Reviewing in five minutes
 
-```mermaid
-flowchart LR
-  A["AI agents"] --> G["MCP gateway<br/>controlled tool access"]
-  G --> O["Orchestrator<br/>coordination and audit"]
-  O --> D["Deploy guard<br/>release gate"]
-```
-
-The diagram shows how the three concerns fit together; the projects are independent and not wired to each other.
-
-## How these were built
-
-With AI-assisted engineering. Design claims are backed by tests in CI, and each project documents what it does **not** do. They are demonstration code written for this portfolio; client work stays private.
+1. Check the three CI badges above.
+2. Open a repository and read **Verify in two minutes**: each claim links to the test that proves it.
+3. Read **Limits** or **Security notes**: what each project does not do is stated openly.
 
 ## Contact
 
 [digitalprojects.dev](https://www.digitalprojects.dev/) · contact@digitalprojects.dev
 
-SUN CODE also builds web apps, digital menus, catalogs and multilingual sites.
+SUN CODE also builds web apps, digital menus, catalogs and multilingual sites. Client work stays private.

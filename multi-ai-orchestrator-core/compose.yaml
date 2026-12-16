@@ -1,4 +1,0 @@
-services:
-  demo:
-    build: .
-    network_mode: none
