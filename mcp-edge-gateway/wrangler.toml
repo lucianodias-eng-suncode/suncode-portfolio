@@ -1,0 +1,10 @@
+name = "mcp-edge-gateway"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ALLOWED_ORIGIN_HOSTS = "localhost,127.0.0.1"
+MAX_PAYLOAD_BYTES = "32768"
+
+# Production auth (never commit the value):  npx wrangler secret put MCP_AUTH_TOKEN

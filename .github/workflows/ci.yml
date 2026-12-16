@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  mcp-edge-gateway:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mcp-edge-gateway
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - run: npx wrangler deploy --dry-run
+
+  multi-ai-orchestrator-core:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: multi-ai-orchestrator-core
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -m unittest discover -s tests -t .
+      - run: docker compose run --rm --build demo
+
+  deploy-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -m unittest discover -s tests -t .
+        working-directory: ai-native-deploy-guard
+      - name: Gate this whole repository
+        run: PYTHONPATH=ai-native-deploy-guard python -m guard.scanner . --allow-email contact@digitalprojects.dev
